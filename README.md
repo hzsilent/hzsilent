@@ -1,16 +1,24 @@
-## Hi there 👋
+# Hi, I'm hzsilent 👋
 
-<!--
-**hzsilent/hzsilent** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## 关于我
 
-Here are some ideas to get you started:
+- 🎓 西北农林科技大学 · 计算机科学专业 · 大二学生
+- 🔬 科创研究方向：计算机视觉（YOLO 目标检测）+ 植物气孔检测
+- 💻 技术栈：C，C++，Python、PyTorch、Git（学习中）
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 我在做什么
+
+| 项目 | 描述 |
+|------|------|
+| [YOLO11s 气孔检测](https://github.com/hzsilent/2048) | 基于注意力机制的植物细胞检测 |
+| [2048 游戏](https://github.com/hzsilent/2048) | GitHub 入门学习项目 |
+
+## 学习目标
+
+- 掌握 Git/GitHub 工作流
+- 深度学习模型部署与优化
+- 计算机视觉在农业中的应用
+
+---
+
+*正在从零搭建我的 GitHub，持续更新中...*
